@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "source": "startup_generator",
+    "generated_from": "output/projects/Kalo/profile.json",
+    "notes": "Field names and values match Surge Discovery create form (Full Mode, 9 steps)"
+  },
+  "project_name": "Kalo",
+  "tagline": "Peer-to-peer prediction markets native to TON — bet on anything, settled by on-chain truth.",
+  "full_description": "Kalo is a TON-native prediction market protocol that lets any Telegram group admin deploy a FunC smart contract market in under 30 seconds via a Telegram Mini App, with no MetaMask or bridge required. Each market runs as an independent on-chain two-sided pool accepting TON or TEP-74 USDT, with AMM-adjusted odds that update in real time as liquidity flows in. Outcome resolution is handled by a decentralized oracle committee of staked TON validators submitting BLS-aggregated signed attestations —",
+  "category": "AI Agents & Automation",
+  "stage": "Prototype",
+  "logo": {
+    "local_path": "",
+    "url": "",
+    "format": "svg",
+    "note": "Surge requires PNG or JPG. Convert SVG → PNG before upload."
+  },
+  "ai_tools": [],
+  "tech_stack": {
+    "languages": [],
+    "dev_tools": [
+      "FunC smart contracts (TON)",
+      "TEP-74 Jetton standard for USDT markets",
+      "TEP-85 Soulbound Token standard for reputation SBTs",
+      "TONConnect 2.0 wallet integration",
+      "Telegram Mini App (TWA) framework",
+      "BLS signature aggregation for oracle committee",
+      "TON Storage for market metadata",
+      "Toncenter v3 API for on-chain indexing",
+      "Factory contract pattern for per-market deployment"
+    ]
+  },
+  "pitch_deck": {
+    "local_path": "",
+    "url": "",
+    "format": "pptx",
+    "note": "Surge requires PDF. Convert PPTX → PDF before upload."
+  },
+  "whitepaper": {
+    "local_path": "",
+    "url": ""
+  },
+  "pitch_video": {
+    "url": "",
+    "source": "youtube",
+    "note": "Must be public/unlisted YouTube URL. Max 800 seconds."
+  },
+  "links": {
+    "website": "https://kalo.ai-gen.surge.xyz",
+    "github": "https://github.com/kalo-ai",
+    "telegram": "https://t.me/kalo_ai",
+    "x_twitter": "https://twitter.com/kalo_ai"
+  },
+  "team_description": "",
+  "team_members": [],
+  "roadmap": [
+    {
+      "quarter": "Q2 2026",
+      "status": "Completed",
+      "goal": "Core Contract Architecture & Local Testnet",
+      "deliverables": []
+    },
+    {
+      "quarter": "Q2 2026",
+      "status": "In Progress",
+      "goal": "Testnet Deployment & Oracle MVP",
+      "deliverables": []
+    },
+    {
+      "quarter": "Q3 2026",
+      "status": "Upcoming",
+      "goal": "Mainnet Launch & Community Markets",
+      "deliverables": []
+    }
+  ],
+  "revenue_sources": {
+    "stripe": null,
+    "paypal": null,
+    "shopify": null
+  },
+  "user_data": {
+    "google_analytics": null,
+    "mixpanel": null
+  },
+  "publish_readiness": {
+    "required": {
+      "logo": false,
+      "project_name": true,
+      "tagline": true,
+      "category": true,
+      "full_description": true,
+      "team": false,
+      "pitch_deck": false,
+      "pitch_video": false
+    },
+    "optional": {
+      "tech_stack": true,
+      "roadmap": true,
+      "socials": true,
+      "revenue_sources": false,
+      "user_data": false
+    },
+    "summary": "Required: 4/8, Optional: 3/5"
+  }
+}
